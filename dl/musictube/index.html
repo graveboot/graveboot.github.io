@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MusicTube 0.30 — BlackBerry OS 7.1</title>
+<style>
+  body { background:#0b0b10; color:#e8e8ee; font-family:Arial,Helvetica,sans-serif; margin:0; padding:24px; line-height:1.5; }
+  .wrap { max-width:720px; margin:0 auto; }
+  h1 { color:#fff; margin:0 0 4px; }
+  .sub { color:#a8a8b4; margin-bottom:24px; }
+  .card { background:#141418; border:1px solid #33333f; border-radius:12px; padding:18px; margin:16px 0; }
+  a.button { display:block; background:#e50914; color:#fff; text-decoration:none; font-weight:bold; text-align:center; padding:14px; border-radius:10px; margin:10px 0; }
+  a.alt { background:#1a1a24; border:1px solid #33333f; }
+  code { color:#fff; background:#1a1a24; padding:2px 5px; border-radius:4px; }
+  ol, ul { padding-left:22px; }
+  .muted { color:#8a8a96; font-size:0.92em; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>MusicTube 0.30</h1>
+  <div class="sub">Stream music on your BlackBerry OS 7 phone. Tested on the BlackBerry 9720.</div>
+
+  <div class="card">
+    <a class="button" href="MusicTube.jad">Install on BlackBerry (open JAD)</a>
+    <a class="button alt" href="MusicTube-0.30-ota.zip">Download all files (ZIP)</a>
+    <div class="muted">Use the native BlackBerry Browser, not Opera Mini.</div>
+  </div>
+
+  <div class="card">
+    <h2>Install</h2>
+    <ol>
+      <li>Delete any older MusicTube from the phone.</li>
+      <li>Connect the phone to Wi-Fi.</li>
+      <li>Open <code>MusicTube.jad</code> in the native browser.</li>
+      <li>Accept the unsigned-app prompt. The installer downloads the sibling CODs.</li>
+    </ol>
+    <p class="muted">MusicTube is split into <code>MusicTube.cod</code> plus 12 sibling
+    <code>MusicTube-*.cod</code> files. They are parts of one app, not alternatives.
+    If the JAD is saved instead of opening, open it from Downloads.</p>
+  </div>
+
+  <div class="card">
+    <h2>USB install</h2>
+    <p>Load all <code>MusicTube*.cod</code> files with the BlackBerry SDK
+    <code>JavaLoader</code>.</p>
+  </div>
+
+  <div class="card">
+    <h2>Source</h2>
+    <p><a href="https://github.com/graveboot/musictube">github.com/graveboot/musictube</a></p>
+    <p class="muted">GPL-3.0. Not affiliated with YouTube, Google, BlackBerry or RIM.</p>
+  </div>
+</div>
+</body>
+</html>

@@ -1,5 +1,5 @@
 MIDlet-Name: MusicTube
-MIDlet-Version: 0.31
+MIDlet-Version: 0.34
 MIDlet-Vendor: MusicTube
 MIDlet-Jar-URL: MusicTube.jar
 MIDlet-Jar-Size: 0
@@ -9,41 +9,41 @@ MIDlet-1: MusicTube,icon.png,
 RIM-MIDlet-Flags-1: 0
 Manifest-Version: 1.0
 RIM-COD-URL: MusicTube.cod
-RIM-COD-Size: 75136
-RIM-COD-Creation-Time: 1796485670
+RIM-COD-Size: 74032
+RIM-COD-Creation-Time: 1796490499
 RIM-COD-Module-Name: MusicTube
 RIM-COD-Module-Dependencies: net_rim_cldc
-RIM-COD-SHA1: 47 ee 57 07 94 cd 22 87 90 bc c7 49 ea 4d b9 3d 03 04 da ac
+RIM-COD-SHA1: d8 e4 75 26 a8 20 0c 63 23 18 4c 3e f9 bc 2c 09 65 a2 a0 93
 RIM-COD-URL-1: MusicTube-1.cod
 RIM-COD-Size-1: 61904
-RIM-COD-SHA1-1: 78 e0 dd 70 c1 b6 58 a5 00 d0 80 c1 9a a2 ed 24 ea 79 3f 3f
+RIM-COD-SHA1-1: ab 22 7f 70 b7 25 e1 ad c0 41 ba eb e2 66 06 71 ac 5e 73 fb
 RIM-COD-URL-2: MusicTube-2.cod
 RIM-COD-Size-2: 61876
-RIM-COD-SHA1-2: c0 d2 78 ca 3c 27 93 77 14 a8 36 d7 43 c4 c5 64 fd c6 57 f1
+RIM-COD-SHA1-2: dc 07 ee 0d b9 4a a0 9d 37 cd ac 0e 6d 6a c7 b6 eb 63 fd 7e
 RIM-COD-URL-3: MusicTube-3.cod
-RIM-COD-Size-3: 85236
-RIM-COD-SHA1-3: 7b 0b b3 f5 c8 66 51 76 cc c4 79 b8 ed 32 b8 1d 70 f6 e8 ef
+RIM-COD-Size-3: 85580
+RIM-COD-SHA1-3: 7e 89 a9 ce 67 65 a7 14 71 bc 09 1a d4 8e 04 46 63 6c c5 6f
 RIM-COD-URL-4: MusicTube-4.cod
-RIM-COD-Size-4: 100336
-RIM-COD-SHA1-4: 8b f4 db 4f 0e b3 ec 04 ff c9 0b 8b 6b 5c 41 c8 53 07 14 eb
+RIM-COD-Size-4: 100492
+RIM-COD-SHA1-4: 00 ac 9b ec d8 10 31 63 09 a8 71 89 91 f5 2f 91 3c e5 c0 91
 RIM-COD-URL-5: MusicTube-5.cod
-RIM-COD-Size-5: 71600
-RIM-COD-SHA1-5: c8 93 f5 0e 04 f4 bd 4b 3c 6b 3a 3a 75 45 45 f8 8e 70 53 27
+RIM-COD-Size-5: 71400
+RIM-COD-SHA1-5: 1b c0 25 c4 e1 4b f0 be aa e5 f6 a6 79 4f e2 e7 f7 f2 6b 7a
 RIM-COD-URL-6: MusicTube-6.cod
-RIM-COD-Size-6: 86912
-RIM-COD-SHA1-6: e5 90 24 f5 48 0b 68 8e 21 ac b9 a7 cc c3 9c 49 34 2c 80 f0
+RIM-COD-Size-6: 86716
+RIM-COD-SHA1-6: 15 78 12 37 2e 8e 7b 97 23 ee cd 19 bb 8b 8c 84 dd 0b f1 9c
 RIM-COD-URL-7: MusicTube-7.cod
-RIM-COD-Size-7: 70208
-RIM-COD-SHA1-7: 2a 5a e0 21 80 1a 76 d4 17 89 14 d2 75 9d 00 6f 57 e0 3d 10
+RIM-COD-Size-7: 70788
+RIM-COD-SHA1-7: 2e 30 12 36 dc 47 0c 70 34 9f 5e 96 20 56 03 66 2c 1e c0 b2
 RIM-COD-URL-8: MusicTube-8.cod
-RIM-COD-Size-8: 85612
-RIM-COD-SHA1-8: c9 85 71 11 24 53 0a 8b df 53 f9 8c ce c0 44 5b 02 0c ba fe
+RIM-COD-Size-8: 85712
+RIM-COD-SHA1-8: 2d 26 38 ed 85 a4 70 26 c7 0d 88 dc a9 53 7e 1a b6 a3 5d 2e
 RIM-COD-URL-9: MusicTube-9.cod
-RIM-COD-Size-9: 95248
-RIM-COD-SHA1-9: 13 f4 92 a8 91 7d a7 7b 0a d4 d6 46 05 f8 20 b6 c4 f4 6a 50
+RIM-COD-Size-9: 96632
+RIM-COD-SHA1-9: 3f e2 1b f3 a9 31 4b 6b be 4d 53 a6 00 3d dc 2d 8e 2e 3e 2e
 RIM-COD-URL-10: MusicTube-10.cod
-RIM-COD-Size-10: 80272
-RIM-COD-SHA1-10: 3a 38 8d d1 0c 6d a5 47 b2 b5 db 6f eb 2c dd 7b d8 cf e7 97
+RIM-COD-Size-10: 80388
+RIM-COD-SHA1-10: b8 da 96 b7 bf 21 38 2c 05 6c c5 99 1c 6a 01 a6 73 f4 35 bc
 RIM-COD-URL-11: MusicTube-11.cod
-RIM-COD-Size-11: 29932
-RIM-COD-SHA1-11: b1 c8 df bd 50 38 1e 59 4f df 95 b6 f2 dd 27 51 00 c5 9e b6
+RIM-COD-Size-11: 29936
+RIM-COD-SHA1-11: 85 ed e1 f6 33 fb 22 93 d3 40 7e c1 ad 9a 49 fa 43 f2 0a d0
